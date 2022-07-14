@@ -7,3 +7,14 @@
 
 4. You can now right click the your model and create a pedantic `domain`:
 > <img width="715" alt="image" src="https://user-images.githubusercontent.com/6302793/179055888-552f4baa-35b1-4173-aa53-9757326a41ca.png">
+
+5. You can now define a collections of terms:
+> <img width="688" alt="image" src="https://user-images.githubusercontent.com/6302793/179056896-e14f42ff-dead-417c-b4ce-89748e293d73.png">
+
+6. Some tips for working with the editor:
+* If in doubt, use `Ctrl+Space`, `Enter`, `Space`, or `Tab` to ask the editor what to do next.
+* If the text you have written is red, don't continue typing - this means that the editor does not know what to do and you have to take a step back and retry (most often with `Ctrl+Space` to choose what type of element you want to create next).
+
+7. Try the visualisation by selecting the domain (e.g., click the blue header of the file) and clicking `Ctrl+Alt+V`.  This should open a window to the right of the editor, currently visualising all terms in the domain.  This is obviously work-in-progress, but note that you can already navigate to the terms by clicking on their visualisation:
+> <img width="1049" alt="image" src="https://user-images.githubusercontent.com/6302793/179058373-8792391c-e2c7-4de8-a5c1-cd383ecb5899.png">
+
