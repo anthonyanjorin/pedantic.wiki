@@ -12,5 +12,5 @@
 6. Choose `Install Plugin from Disk...` and navigate to the `pedantic_vXXX.zip` you just downloaded.
 > <img width="676" alt="image" src="https://user-images.githubusercontent.com/6302793/179044701-439ace21-b5fe-4184-ba28-b63680ef8ec4.png">
 
-7. Restart MPS and make sure that pedantic is now installed:
+7. Restart MPS and make sure that pedantic is now installed in the correct version:
 > <img width="518" alt="image" src="https://user-images.githubusercontent.com/6302793/179045763-0c74e557-8aa3-4f7a-b249-8d8dc7c8a52c.png">
