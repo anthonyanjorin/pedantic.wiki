@@ -5,11 +5,11 @@
 3. Choose to create a `Solution project` and enter a project name, project location, solution name, and solution location of your choice.
 > <img width="625" alt="image" src="https://user-images.githubusercontent.com/6302793/179052976-655fc970-78df-422a-a1e1-af4176c475e2.png">
  
-4. Download the latest `pedantic.zip` from https://github.com/anthonyanjorin/pedantic/tree/master/release
+4. Download the latest `pedantic_vXXX.zip` from https://github.com/anthonyanjorin/pedantic/tree/master/release
 5. Start MPS and navigate to `Plugins...`
 > <img width="504" alt="image" src="https://user-images.githubusercontent.com/6302793/179044317-bdb9f74f-7754-4ed0-affb-e721baef84e4.png">
 
-6. Choose `Install Plugin from Disk...` and navigate to the `pedantic.zip` you just downloaded.
+6. Choose `Install Plugin from Disk...` and navigate to the `pedantic_vXXX.zip` you just downloaded.
 > <img width="676" alt="image" src="https://user-images.githubusercontent.com/6302793/179044701-439ace21-b5fe-4184-ba28-b63680ef8ec4.png">
 
 7. Restart MPS and make sure that pedantic is now installed:
