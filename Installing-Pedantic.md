@@ -1,5 +1,5 @@
 1. Download and install the latest MPS for your OS from https://www.jetbrains.com/mps/download/
-2. Start MPS and choose to create a `New Project` for a new local project.  For a project shared with others, choose `Get from VCS` and enter the required information for your versioning system.
+2. Start MPS and choose to create a `New Project` for a new local project.  For a project shared with others, choose `Get from VCS` and enter the required information for your versioning system.  If you have already checked out such a project, choose `Open` to navigate to the existing MPS project.
 > <img width="518" alt="image" src="https://user-images.githubusercontent.com/6302793/179051749-f8e359f6-5b26-49af-a07d-0b6f3d31c1e3.png">
 
 3. For a new project, choose to create a `Solution project` and enter a project name, project location, solution name, and solution location of your choice.  
