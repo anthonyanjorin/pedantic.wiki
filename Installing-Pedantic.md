@@ -14,3 +14,5 @@
 
 7. Restart MPS and make sure that pedantic is now installed in the correct version:
 > <img width="518" alt="image" src="https://user-images.githubusercontent.com/6302793/179045763-0c74e557-8aa3-4f7a-b249-8d8dc7c8a52c.png">
+
+8. Check out the other howtos in the rest of the wiki.
