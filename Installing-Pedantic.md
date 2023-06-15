@@ -2,7 +2,7 @@
 2. Start MPS and choose to create a `New Project`
 > <img width="518" alt="image" src="https://user-images.githubusercontent.com/6302793/179051749-f8e359f6-5b26-49af-a07d-0b6f3d31c1e3.png">
 
-3. For a local project, choose to create a `Solution project` and enter a project name, project location, solution name, and solution location of your choice.
+3. For a local project, choose to create a `Solution project` and enter a project name, project location, solution name, and solution location of your choice.  For a project shared with others, choose `` and enter the required information for your versioning system.
 > <img width="625" alt="image" src="https://user-images.githubusercontent.com/6302793/179052976-655fc970-78df-422a-a1e1-af4176c475e2.png">
  
 4. Download the latest `pedantic_vXXX.zip` from https://github.com/anthonyanjorin/pedantic/tree/master/release
