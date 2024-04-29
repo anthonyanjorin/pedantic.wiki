@@ -1,5 +1,5 @@
 Welcome to the pedantic wiki!
 
-[Installing Pedantic](Installing-Pedantic)
+[How to install Pedantic](How-to-install-Pedantic)
 
 [First Steps with Pedantic](First-Steps-with-Pedantic)
