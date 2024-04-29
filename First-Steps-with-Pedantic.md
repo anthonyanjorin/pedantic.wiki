@@ -15,4 +15,4 @@
 * If in doubt, use `Ctrl+Space`, `Enter`, `Space`, or `Tab` to ask the editor what to do next.
 * If the text you have written is red, don't continue typing - this means that the editor does not know what to do and you have to take a step back and retry (most often with `Ctrl+Space` to choose what type of element you want to create next).
 
-7. Try the visualisation by selecting a term (i.e., click a purple word) and pressing `Ctrl+Alt+V`.  This should open a window to the right of the editor, currently visualising the term with its immediate context. Note that you can navigate to all terms in the visualisation by clicking on them.
+7. Try the visualisation by selecting a term (i.e., click a purple word) and pressing `Ctrl+Alt+V`.  This should open a window to the right of the editor, visualising the term with its immediate context. Note that you can navigate to all terms in the visualisation by clicking on them.
